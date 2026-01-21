@@ -1,0 +1,323 @@
+/**
+ * Frontend CSS
+ * Version: 1.0.0
+ * 
+ * Lưu ý: Không style cho input, select, textarea, button cơ bản
+ * Chỉ style layout và component đặc thù của plugin
+ */
+
+/* Container */
+.ess-store-locator {
+    margin: 20px 0;
+}
+
+.ess-container {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 20px;
+    min-height: 600px;
+}
+
+/* Filter Section */
+.ess-filter-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ess-filter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ess-filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ess-filter-item label {
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+.ess-select {
+    width: 100%;
+}
+
+.ess-btn {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    border: 1px #ccc solid;
+    background-color: white;
+    line-height: normal;
+    min-height: auto;
+    height: auto;
+    text-transform: none;
+}
+
+.ess-btn .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.ess-btn-primary {
+    flex: 1;
+}
+
+.ess-btn-secondary {
+    flex: 1;
+}
+
+.ess-btn-sm {
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.ess-btn:hover {
+    opacity: 0.9;
+}
+
+.ess-btn:active {
+    transform: translateY(1px);
+}
+
+/* Store List */
+.ess-store-list {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    flex: 1;
+}
+
+.ess-store-list-header {
+    padding: 12px 15px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+}
+
+.ess-store-list-header h4 {
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.ess-store-count {
+    color: #666;
+    font-weight: normal;
+}
+
+.ess-store-items {
+    flex: 1;
+    overflow-y: auto;
+    max-height: 500px;
+}
+
+.ess-store-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.ess-store-item:hover {
+    background: #f9f9f9;
+}
+
+.ess-store-item:last-child {
+    border-bottom: none;
+}
+
+.ess-store-item.active {
+    background: #e8f4fd;
+}
+
+.ess-store-item-header h5 {
+    margin: 0 0 8px 0;
+    font-size: 1.05em;
+    font-weight: 600;
+    color: #333;
+}
+
+.ess-store-item-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.ess-store-item-body p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #666;
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.ess-store-item-body .dashicons {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: #999;
+}
+
+.ess-store-address {
+    line-height: 1.4;
+}
+
+.ess-store-phone a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.ess-store-phone a:hover {
+    text-decoration: underline;
+}
+
+.ess-store-item-footer {
+    display: flex;
+    gap: 8px;
+}
+
+.ess-no-stores {
+    padding: 40px 20px;
+    text-align: center;
+    color: #666;
+}
+
+.ess-loading {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+}
+
+/* Map Section */
+.ess-map-section {
+    position: relative;
+}
+
+.ess-map {
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Leaflet popup customization */
+.ess-map .leaflet-popup-content-wrapper {
+    border-radius: 8px;
+    padding: 0;
+}
+
+.ess-map .leaflet-popup-content {
+    margin: 0;
+    min-width: 250px;
+}
+
+.ess-popup-header {
+    padding: 12px 15px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+}
+
+.ess-popup-header h5 {
+    margin: 0;
+    font-size: 1.05em;
+    font-weight: 600;
+}
+
+.ess-popup-body {
+    padding: 12px 15px;
+}
+
+.ess-popup-body p {
+    margin: 0 0 8px 0;
+    font-size: 0.9em;
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.ess-popup-body p:last-child {
+    margin-bottom: 0;
+}
+
+.ess-popup-body .dashicons {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: #999;
+}
+
+.ess-popup-footer {
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border-top: 1px solid #eee;
+}
+
+.ess-popup-footer a {
+    text-decoration: none;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 992px) {
+    .ess-container {
+        grid-template-columns: 1fr;
+    }
+
+    .ess-filter-section {
+        order: 1;
+    }
+
+    .ess-map-section {
+        order: 2;
+        min-height: 400px;
+    }
+
+    .ess-store-items {
+        max-height: 300px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .ess-store-locator {
+        margin: 10px 0;
+    }
+
+    .ess-container {
+        gap: 15px;
+    }
+
+    .ess-filter-item:last-child {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .ess-map {
+        height: 350px !important;
+    }
+}
+
+/* Print styles */
+@media print {
+    .ess-filter-section {
+        display: none;
+    }
+
+    .ess-container {
+        grid-template-columns: 1fr;
+    }
+}

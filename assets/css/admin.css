@@ -1,0 +1,81 @@
+/**
+ * Admin CSS
+ * Version: 1.0.0
+ */
+
+/* Form Styles - Kế thừa từ WordPress, chỉ điều chỉnh spacing và layout */
+.ess-province-select,
+.ess-ward-select {
+    min-width: 300px;
+}
+
+/* Map Picker */
+#ess-map-picker {
+    border-radius: 4px;
+}
+
+#ess-map-picker .leaflet-container {
+    font-family: inherit;
+}
+
+/* Store form layout improvements */
+#ess-store-form .form-table th {
+    width: 180px;
+}
+
+/* Required field marker */
+.required {
+    color: #d63638;
+}
+
+/* List table improvements */
+.wp-list-table .dashicons {
+    vertical-align: middle;
+}
+
+/* Loading state */
+.ess-loading {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+/* Filter form in list pages */
+.wrap>form {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.wrap>form label {
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.wrap>form select {
+    min-width: 200px;
+}
+
+#ess-find-coords-from-ward,
+#ess-find-coords {
+    white-space: nowrap;
+}
+
+#ess-find-coords-from-ward .dashicons.dashicons-search,
+#ess-find-coords .dashicons.dashicons-search {
+    vertical-align: middle;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+
+    .ess-province-select,
+    .ess-ward-select {
+        min-width: 100%;
+    }
+
+    #ess-store-form .form-table th {
+        width: auto;
+    }
+}

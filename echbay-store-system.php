@@ -32,6 +32,7 @@ require_once ESS_PLUGIN_DIR . 'includes/class-db.php';
 require_once ESS_PLUGIN_DIR . 'includes/class-admin.php';
 require_once ESS_PLUGIN_DIR . 'includes/class-ajax.php';
 require_once ESS_PLUGIN_DIR . 'includes/class-frontend.php';
+require_once ESS_PLUGIN_DIR . 'includes/class-updater.php';
 
 /**
  * Main plugin class
@@ -124,6 +125,9 @@ class EchBay_Store_System
      */
     public function init()
     {
+        // GitHub update checker
+        ESS_Updater::get_instance();
+
         // Initialize admin
         if (is_admin()) {
             ESS_Admin::get_instance();
